@@ -4,7 +4,7 @@ The on-device models that the Hideout app downloads, once, when its owner turns 
 the phone. Each file is checked against its SHA-256 before the app uses it, and the app sends nothing about its owner
 or their photos when it downloads them. Nothing else is in this repository. Licences and sources: `licenses/`.
 
-The app downloads from the tag `models-v1`: `https://raw.githubusercontent.com/naveenv19/models/models-v1/<path>`.
+The app downloads from the commit 9eeff0f9b6a391d0334fe2f60b63035dbdf92196 of `main`: `https://raw.githubusercontent.com/naveenv19/models/9eeff0f9b6a391d0334fe2f60b63035dbdf92196/<path>`, so the files it trusts never change under it.
 
 | Path | Bytes | SHA-256 | Used by | Licence |
 |---|---|---|---|---|
